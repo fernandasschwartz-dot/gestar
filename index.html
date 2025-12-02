@@ -1,0 +1,2773 @@
+<!DOCTYPE html>
+
+<html lang="pt-BR">
+
+<head>
+
+  <meta charset="UTF-8">
+
+  <title>PRÉ-NATAL DRA SCHWARTZ</title>
+
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+
+
+  <style>
+
+    :root {
+
+      --rosa1: #ec407a;
+
+      --rosa2: #d81b60;
+
+      --rosa3: #f48fb1;
+
+      --rosa-claro: #ffe4ef;
+
+      --bg: #fff7fb;
+
+      --texto: #333;
+
+
+
+      --risk-baixo: #e8f5e9;
+
+      --risk-inter: #fff8e1;
+
+      --risk-alto: #ffebee;
+
+    }
+
+
+
+    * {
+
+      box-sizing: border-box;
+
+    }
+
+
+
+    body {
+
+      margin: 0;
+
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif;
+
+      background: var(--bg);
+
+      color: var(--texto);
+
+    }
+
+
+
+    header {
+
+      background: linear-gradient(135deg, var(--rosa1), var(--rosa2));
+
+      color: white;
+
+      padding: 18px 20px 12px;
+
+      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.18);
+
+      border-bottom-left-radius: 22px;
+
+      border-bottom-right-radius: 22px;
+
+      position: sticky;
+
+      top: 0;
+
+      z-index: 10;
+
+    }
+
+
+
+    header h1 {
+
+      margin: 0;
+
+      font-size: 20px;
+
+    }
+
+
+
+    .subtitle {
+
+      margin: 0;
+
+      font-size: 13px;
+
+      opacity: 0.9;
+
+    }
+
+
+
+    .header-top-row {
+
+      display: flex;
+
+      justify-content: space-between;
+
+      align-items: center;
+
+      gap: 12px;
+
+      flex-wrap: wrap;
+
+    }
+
+
+
+    .logo-title {
+
+      display: flex;
+
+      align-items: center;
+
+      gap: 10px;
+
+    }
+
+
+
+    .logo-circle {
+
+      width: 44px;
+
+      height: 44px;
+
+      border-radius: 999px;
+
+      background: rgba(255, 255, 255, 0.2);
+
+      display: flex;
+
+      align-items: center;
+
+      justify-content: center;
+
+      font-size: 24px;
+
+    }
+
+
+
+    .chips-row {
+
+      display: flex;
+
+      flex-wrap: wrap;
+
+      gap: 6px;
+
+      margin-top: 6px;
+
+    }
+
+
+
+    .chip {
+
+      background: rgba(255, 255, 255, 0.18);
+
+      border-radius: 999px;
+
+      padding: 4px 10px;
+
+      font-size: 11px;
+
+      display: inline-flex;
+
+      align-items: center;
+
+      gap: 4px;
+
+    }
+
+
+
+    main {
+
+      max-width: 1200px;
+
+      margin: 0 auto;
+
+      padding: 16px;
+
+    }
+
+
+
+    .container {
+
+      display: grid;
+
+      grid-template-columns: 1.1fr 1.2fr;
+
+      gap: 16px;
+
+    }
+
+
+
+    @media (max-width: 960px) {
+
+      .container {
+
+        grid-template-columns: 1fr;
+
+      }
+
+    }
+
+
+
+    .card {
+
+      background: white;
+
+      border-radius: 16px;
+
+      padding: 16px 14px;
+
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.08);
+
+      margin-bottom: 12px;
+
+    }
+
+
+
+    .card h2 {
+
+      margin: 0 0 10px;
+
+      font-size: 18px;
+
+      color: #880e4f;
+
+      display: flex;
+
+      align-items: center;
+
+      gap: 6px;
+
+    }
+
+
+
+    .card h3 {
+
+      margin: 10px 0 6px;
+
+      font-size: 15px;
+
+      color: #880e4f;
+
+    }
+
+
+
+    .row {
+
+      display: flex;
+
+      flex-wrap: wrap;
+
+      gap: 10px;
+
+    }
+
+
+
+    .col-6 {
+
+      flex: 1 1 calc(50% - 10px);
+
+      min-width: 170px;
+
+    }
+
+
+
+    .col-4 {
+
+      flex: 1 1 calc(33.33% - 10px);
+
+      min-width: 140px;
+
+    }
+
+
+
+    .col-3 {
+
+      flex: 1 1 calc(25% - 10px);
+
+      min-width: 120px;
+
+    }
+
+
+
+    .col-12 {
+
+      flex: 1 1 100%;
+
+    }
+
+
+
+    label {
+
+      font-weight: 600;
+
+      font-size: 13px;
+
+      display: block;
+
+      margin-bottom: 2px;
+
+    }
+
+
+
+    input,
+
+    select,
+
+    textarea {
+
+      width: 100%;
+
+      border-radius: 10px;
+
+      border: 1px solid #cbd5e1;
+
+      padding: 7px 9px;
+
+      font-size: 13px;
+
+      font-family: inherit;
+
+    }
+
+
+
+    textarea {
+
+      min-height: 54px;
+
+      resize: vertical;
+
+    }
+
+
+
+    .small {
+
+      font-size: 11px;
+
+      color: #6b7280;
+
+    }
+
+
+
+    .btn-primary {
+
+      background: var(--rosa1);
+
+      border: none;
+
+      border-radius: 999px;
+
+      padding: 7px 14px;
+
+      color: white;
+
+      font-size: 13px;
+
+      cursor: pointer;
+
+      display: inline-flex;
+
+      align-items: center;
+
+      gap: 4px;
+
+    }
+
+
+
+    .btn-primary:hover {
+
+      background: var(--rosa2);
+
+    }
+
+
+
+    .btn-outline {
+
+      border-radius: 999px;
+
+      padding: 6px 10px;
+
+      font-size: 12px;
+
+      background: white;
+
+      border: 1px solid var(--rosa2);
+
+      color: var(--rosa2);
+
+      cursor: pointer;
+
+    }
+
+
+
+    .btn-outline:hover {
+
+      background: var(--rosa-claro);
+
+    }
+
+
+
+    .btn-danger {
+
+      background: #b91c1c;
+
+      border: none;
+
+      color: #fff;
+
+      border-radius: 999px;
+
+      padding: 6px 10px;
+
+      font-size: 12px;
+
+      cursor: pointer;
+
+    }
+
+
+
+    .btn-small {
+
+      font-size: 11px;
+
+      padding: 5px 8px;
+
+    }
+
+
+
+    .row-actions {
+
+      display: flex;
+
+      flex-wrap: wrap;
+
+      gap: 6px;
+
+      margin-top: 10px;
+
+    }
+
+
+
+    .badge {
+
+      display: inline-flex;
+
+      align-items: center;
+
+      padding: 3px 6px;
+
+      border-radius: 999px;
+
+      font-size: 11px;
+
+      margin-bottom: 2px;
+
+    }
+
+
+
+    .badge-ok {
+
+      background: #e8f5e9;
+
+      color: #1b5e20;
+
+      border: 1px solid #66bb6a;
+
+    }
+
+
+
+    .badge-warn {
+
+      background: #fff3cd;
+
+      color: #92400e;
+
+      border: 1px solid #fbbf24;
+
+    }
+
+
+
+    .badge-neutral {
+
+      background: #f3f4f6;
+
+      color: #374151;
+
+      border: 1px solid #e5e7eb;
+
+    }
+
+
+
+    .table-wrapper {
+
+      width: 100%;
+
+      overflow-x: auto;
+
+      border-radius: 12px;
+
+      border: 1px solid #e5e7eb;
+
+      background: white;
+
+    }
+
+
+
+    table {
+
+      width: 100%;
+
+      border-collapse: collapse;
+
+      font-size: 12px;
+
+    }
+
+
+
+    th,
+
+    td {
+
+      padding: 6px 6px;
+
+      border-bottom: 1px solid #eee;
+
+      text-align: left;
+
+      vertical-align: top;
+
+    }
+
+
+
+    th {
+
+      position: sticky;
+
+      top: 0;
+
+      background: var(--rosa-claro);
+
+      z-index: 1;
+
+      font-size: 12px;
+
+    }
+
+
+
+    .row-baixo { background: var(--risk-baixo); border-left: 4px solid #2e7d32; }
+
+    .row-intermediario { background: var(--risk-inter); border-left: 4px solid #f9a825; }
+
+    .row-alto { background: var(--risk-alto); border-left: 4px solid #c62828; }
+
+
+
+    .pill-risk {
+
+      border-radius: 999px;
+
+      padding: 3px 8px;
+
+      font-size: 11px;
+
+      font-weight: 600;
+
+      display: inline-flex;
+
+      align-items: center;
+
+      gap: 4px;
+
+    }
+
+
+
+    .pill-risk.baixo {
+
+      background: var(--risk-baixo);
+
+      border: 1px solid #4caf50;
+
+      color: #1b5e20;
+
+    }
+
+
+
+    .pill-risk.intermediario {
+
+      background: var(--risk-inter);
+
+      border: 1px solid #f9a825;
+
+      color: #f57f17;
+
+    }
+
+
+
+    .pill-risk.alto {
+
+      background: var(--risk-alto);
+
+      border: 1px solid #e53935;
+
+      color: #b71c1c;
+
+    }
+
+
+
+    .pill-ig {
+
+      border-radius: 999px;
+
+      padding: 3px 8px;
+
+      font-size: 11px;
+
+      background: #e3f2fd;
+
+      border: 1px solid #64b5f6;
+
+      color: #0d47a1;
+
+    }
+
+
+
+    .alert-text {
+
+      font-size: 11px;
+
+      color: #b91c1c;
+
+    }
+
+
+
+    .filter-buttons {
+
+      display: flex;
+
+      gap: 6px;
+
+      flex-wrap: wrap;
+
+      justify-content: flex-end;
+
+    }
+
+
+
+    .btn-filter-active {
+
+      background: var(--rosa2);
+
+      color: #fff;
+
+    }
+
+
+
+    .backup-box {
+
+      border-radius: 12px;
+
+      border: 1px dashed #cbd5e1;
+
+      padding: 10px;
+
+      background: #f9fafb;
+
+      font-size: 12px;
+
+    }
+
+  </style>
+
+</head>
+
+
+
+<body>
+
+
+
+  <header>
+
+    <div class="header-top-row">
+
+      <div class="logo-title">
+
+        <div class="logo-circle">🤰</div>
+
+        <div>
+
+          <h1>Pré-natal – Dra. Schwartz</h1>
+
+          <p class="subtitle">Gerenciamento por UBS, risco e janelas de exames</p>
+
+        </div>
+
+      </div>
+
+    </div>
+
+
+
+    <div class="chips-row">
+
+      <span class="chip">📌 Rastreamento organizado</span>
+
+      <span class="chip">🩺 Consultas por risco</span>
+
+      <span class="chip">🧪 Alertas de exames</span>
+
+      <span class="chip">💉 Vacinas & Odonto</span>
+
+      <span class="chip">📅 IG pela US / DUM</span>
+
+    </div>
+
+  </header>
+
+
+
+  <main>
+
+    <div class="container">
+
+
+
+      <!-- FORMULÁRIO -->
+
+      <div class="card">
+
+        <h2>🤰 Cadastrar / Editar Gestante</h2>
+
+        <form id="formGestante" onsubmit="event.preventDefault(); salvarGestante();">
+
+          <input type="hidden" id="id">
+
+
+
+          <div class="row">
+
+            <div class="col-6">
+
+              <label>Nome completo</label>
+
+              <input id="nome" placeholder="Nome da gestante" required>
+
+            </div>
+
+            <div class="col-3">
+
+              <label>Data de nascimento</label>
+
+              <input id="dataNasc" type="date">
+
+            </div>
+
+            <div class="col-3">
+
+              <label>Idade (anos)</label>
+
+              <input id="idade" type="number" min="10" max="55" placeholder="Em anos">
+
+            </div>
+
+          </div>
+
+
+
+          <div class="row" style="margin-top:8px;">
+
+            <div class="col-4">
+
+              <label>UBS</label>
+
+              <input id="ubs" placeholder="Santuario, Rocio, Serrinha...">
+
+            </div>
+
+            <div class="col-4">
+
+              <label>Microárea</label>
+
+              <input id="microarea" placeholder="Ex.: 1, 2, 3...">
+
+            </div>
+
+            <div class="col-4">
+
+              <label>ACS</label>
+
+              <input id="acs" placeholder="Nome da ACS">
+
+            </div>
+
+          </div>
+
+
+
+          <h3>Gestação</h3>
+
+          <div class="row">
+
+            <div class="col-3">
+
+              <label>DUM</label>
+
+              <input id="dum" type="date">
+
+            </div>
+
+            <div class="col-3">
+
+              <label>1ª US (data)</label>
+
+              <input id="usData" type="date">
+
+            </div>
+
+            <div class="col-3">
+
+              <label>IG na US (semanas)</label>
+
+              <input id="usSemanas" type="number" min="0" max="45">
+
+            </div>
+
+            <div class="col-3">
+
+              <label>IG na US (dias)</label>
+
+              <input id="usDias" type="number" min="0" max="6">
+
+            </div>
+
+          </div>
+
+
+
+          <div class="row" style="margin-top:8px;">
+
+            <div class="col-3">
+
+              <label>Risco</label>
+
+              <select id="risco">
+
+                <option value="">Não informado</option>
+
+                <option value="baixo">Risco habitual</option>
+
+                <option value="intermediario">Intermediário</option>
+
+                <option value="alto">Alto risco</option>
+
+              </select>
+
+            </div>
+
+            <div class="col-3">
+
+              <label>Última consulta</label>
+
+              <input id="consultaUltima" type="date">
+
+            </div>
+
+            <div class="col-3">
+
+              <label>Próxima consulta (pode ajustar)</label>
+
+              <input id="consultaProxima" type="date">
+
+            </div>
+
+            <div class="col-3">
+
+              <label>DPP (calculada)</label>
+
+              <input id="dpp" type="date" readonly>
+
+            </div>
+
+          </div>
+
+
+
+          <h3>Exames principais</h3>
+
+          <div class="row">
+
+            <div class="col-3">
+
+              <label>Exames 1º tri</label>
+
+              <select id="ex1">
+
+                <option value="">Não informado</option>
+
+                <option value="realizado">Realizado</option>
+
+                <option value="solicitado">Solicitado</option>
+
+              </select>
+
+            </div>
+
+
+
+            <div class="col-3">
+
+              <label>Exames 2º tri / TTOG</label>
+
+              <select id="ex2">
+
+                <option value="">Não informado</option>
+
+                <option value="realizado">Realizado</option>
+
+                <option value="solicitado">Solicitado</option>
+
+              </select>
+
+            </div>
+
+
+
+            <div class="col-3">
+
+              <label>Exames 3º tri</label>
+
+              <select id="ex3">
+
+                <option value="">Não informado</option>
+
+                <option value="realizado">Realizado</option>
+
+                <option value="solicitado">Solicitado</option>
+
+              </select>
+
+            </div>
+
+
+
+            <div class="col-3">
+
+              <label>Swab retal-vaginal</label>
+
+              <select id="swab">
+
+                <option value="">Não informado</option>
+
+                <option value="realizado">Realizado</option>
+
+                <option value="solicitado">Solicitado</option>
+
+              </select>
+
+            </div>
+
+          </div>
+
+
+
+          <div class="row" style="margin-top:8px;">
+
+            <div class="col-3">
+
+              <label>Vacinas</label>
+
+              <select id="vacinas">
+
+                <option value="">Não informado</option>
+
+                <option value="ok">OK / em dia</option>
+
+                <option value="pendente">Pendente</option>
+
+              </select>
+
+            </div>
+
+
+
+            <div class="col-3">
+
+              <label>Odonto</label>
+
+              <select id="odonto">
+
+                <option value="">Não informado</option>
+
+                <option value="ok">OK</option>
+
+                <option value="pendente">Pendente</option>
+
+              </select>
+
+            </div>
+
+          </div>
+
+
+
+          <h3>Condições e observações</h3>
+
+          <div class="row">
+
+            <div class="col-6">
+
+              <label>Condições de saúde / comorbidades</label>
+
+              <textarea id="condicoes" placeholder="Ex.: HAS, DM2, cardiopatia, uso de medicação contínua..."></textarea>
+
+            </div>
+
+
+
+            <div class="col-6">
+
+              <label>Alergias</label>
+
+              <textarea id="alergias" placeholder="Ex.: alergia a dipirona, penicilina, alimentos..."></textarea>
+
+            </div>
+
+          </div>
+
+
+
+          <div class="row" style="margin-top:8px;">
+
+            <div class="col-12">
+
+              <label>Justificativa da estratificação de risco / observações</label>
+
+              <textarea id="justificativa" placeholder="Resumir por que está em alto/intermediário risco, fatores clínicos, sociais etc."></textarea>
+
+            </div>
+
+          </div>
+
+
+
+          <div class="row-actions">
+
+            <button type="submit" class="btn-primary">💾 Salvar / atualizar</button>
+
+            <button type="button" class="btn-outline" onclick="novoCadastro()">🧹 Limpar formulário</button>
+
+            <button type="button" class="btn-outline" onclick="gerarProximaConsulta()">📅 Calcular próxima consulta</button>
+
+          </div>
+
+
+
+          <div class="small" style="margin-top:6px;">
+
+            As regras seguem o protocolo: maior risco = intervalos menores, especialmente após 28s e 36s.
+
+          </div>
+
+
+
+        </form>
+
+      </div>
+
+
+
+      <!-- LISTA / TABELA + BACKUP -->
+
+      <div>
+
+        <div class="card">
+
+          <div class="row" style="margin-bottom:8px;">
+
+            <div class="col-6">
+
+              <h2>📋 Gestantes cadastradas</h2>
+
+            </div>
+
+            <div class="col-6" style="text-align:right;">
+
+              <div class="filter-buttons">
+
+                <button type="button" class="btn-outline btn-small" id="f-todas" onclick="setFiltro('todas')">👀 Todas</button>
+
+                <button type="button" class="btn-outline btn-small" id="f-atraso" onclick="setFiltro('atraso')">⏰ Em atraso</button>
+
+                <button type="button" class="btn-outline btn-small" id="f-risco" onclick="setFiltro('risco')">⚠️ Interm./Alto risco</button>
+
+                <button class="btn-outline btn-small" onclick="exportarCSV()">📤 CSV</button>
+
+                <button class="btn-outline btn-small" onclick="exportarPDFGeral()">📄 PDF geral</button>
+
+              </div>
+
+            </div>
+
+          </div>
+
+
+
+          <div class="table-wrapper">
+
+            <table>
+
+              <thead>
+
+                <tr>
+
+                  <th>Nome</th>
+
+                  <th>IG hoje</th>
+
+                  <th>Risco</th>
+
+                  <th>UBS / Microárea / ACS</th>
+
+                  <th>DUM / 1ª US</th>
+
+                  <th>Consultas</th>
+
+                  <th>Exames / vacinas</th>
+
+                  <th>Condições / justificativa</th>
+
+                  <th>Ações</th>
+
+                </tr>
+
+              </thead>
+
+              <tbody id="tabela-gestantes"></tbody>
+
+            </table>
+
+          </div>
+
+
+
+          <div class="small" style="margin-top:6px;">
+
+            Lista ordenada por: consulta atrasada ⟶ maior risco ⟶ maior IG.  
+
+            Alertas por janelas: 1º tri, US morfológica 20–26s, TTOG/2º tri 24–28s, exames 3º tri 32–36s, US 34–37s, swab 35–37s.
+
+          </div>
+
+        </div>
+
+
+
+        <div class="card">
+
+          <h2>📦 Backup e compartilhamento</h2>
+
+          <div class="row">
+
+            <div class="col-6">
+
+              <div class="backup-box">
+
+                <p class="small">
+
+                  O backup exporta todos os dados desta UBS em um arquivo JSON.  
+
+                  Guarde em local seguro. Para importar, basta selecionar o arquivo salvo.
+
+                </p>
+
+                <div class="row-actions">
+
+                  <button class="btn-outline" type="button" onclick="exportarBackup()">📤 Exportar backup</button>
+
+                  <button class="btn-outline" type="button" onclick="document.getElementById('inputBackup').click()">📥 Importar backup</button>
+
+                  <input id="inputBackup" type="file" accept=".json" style="display:none" onchange="importarBackup(event)">
+
+                </div>
+
+              </div>
+
+            </div>
+
+            <div class="col-6">
+
+              <p class="small">
+
+                QR Code para abrir esta mesma página em outro dispositivo.  
+
+                Ideal para compartilhar com a equipe da UBS.
+
+              </p>
+
+              <div id="qrcode"></div>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+
+
+    </div>
+
+  </main>
+
+
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js"></script>
+
+
+
+  <script>
+
+    const STORAGE_KEY = "prenatal_dra_schwartz_v6";
+
+    let filtroAtual = "todas";
+
+
+
+    function carregarGestantes() {
+
+      const raw = localStorage.getItem(STORAGE_KEY);
+
+      if (!raw) return [];
+
+      try { return JSON.parse(raw); } catch(e) { console.error(e); return []; }
+
+    }
+
+
+
+    function salvarGestantes(lista) {
+
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(lista));
+
+    }
+
+
+
+    function calcularIdade(dataNascStr) {
+
+      if (!dataNascStr) return "";
+
+      const d = new Date(dataNascStr);
+
+      if (isNaN(d)) return "";
+
+      const hoje = new Date();
+
+      let idade = hoje.getFullYear() - d.getFullYear();
+
+      const m = hoje.getMonth() - d.getMonth();
+
+      if (m < 0 || (m === 0 && hoje.getDate() < d.getDate())) {
+
+        idade--;
+
+      }
+
+      return idade;
+
+    }
+
+
+
+    function calcularIG(dum, usData, usSemanas, usDias) {
+
+      const hoje = new Date();
+
+      hoje.setHours(0,0,0,0);
+
+
+
+      if (usData && usSemanas !== "" && usSemanas != null) {
+
+        const ref = new Date(usData + "T00:00:00");
+
+        if (isNaN(ref)) return null;
+
+        const w = parseInt(usSemanas || "0", 10);
+
+        const d = parseInt(usDias || "0", 10);
+
+        if (isNaN(w) || isNaN(d)) return null;
+
+
+
+        const diasReferencia = w * 7 + d;
+
+        const diffDias = Math.round((hoje - ref) / 86400000);
+
+        const total = diasReferencia + diffDias;
+
+        if (total < 0) return null;
+
+
+
+        return { semanas: Math.floor(total / 7), dias: total % 7, total, metodo: "US" };
+
+      }
+
+
+
+      if (dum) {
+
+        const ref = new Date(dum + "T00:00:00");
+
+        if (isNaN(ref)) return null;
+
+        const diffDias = Math.round((hoje - ref) / 86400000);
+
+        if (diffDias < 0) return null;
+
+
+
+        return { semanas: Math.floor(diffDias / 7), dias: diffDias % 7, total: diffDias, metodo: "DUM" };
+
+      }
+
+      return null;
+
+    }
+
+
+
+    function estimarDPP(dum, usData, usSemanas, usDias) {
+
+      let base = null;
+
+
+
+      if (dum) {
+
+        const d = new Date(dum + "T00:00:00");
+
+        if (!isNaN(d)) base = d;
+
+      } else if (usData && usSemanas !== "" && usSemanas != null) {
+
+        const ref = new Date(usData + "T00:00:00");
+
+        const w = parseInt(usSemanas || "0", 10);
+
+        const d = parseInt(usDias || "0", 10);
+
+
+
+        if (!isNaN(ref) && !isNaN(w) && !isNaN(d)) {
+
+          const diasIG = w * 7 + d;
+
+          base = new Date(ref.getTime() - diasIG * 86400000);
+
+        }
+
+      }
+
+
+
+      if (!base) return "";
+
+      const dpp = new Date(base.getTime() + 280 * 86400000);
+
+      return dpp.toISOString().slice(0,10);
+
+    }
+
+
+
+    function sugerirProximaConsulta(ig, risco, consultaUltimaStr) {
+
+      if (!ig) return "";
+
+      let diasIntervalo;
+
+
+
+      if (risco === "alto") {
+
+        if (ig.semanas < 28) diasIntervalo = 14;
+
+        else if (ig.semanas < 36) diasIntervalo = 7;
+
+        else diasIntervalo = 7;
+
+      } else if (risco === "intermediario") {
+
+        if (ig.semanas < 28) diasIntervalo = 21;
+
+        else if (ig.semanas < 36) diasIntervalo = 14;
+
+        else diasIntervalo = 7;
+
+      } else {
+
+        if (ig.semanas < 28) diasIntervalo = 30;
+
+        else if (ig.semanas < 36) diasIntervalo = 21;
+
+        else diasIntervalo = 7;
+
+      }
+
+
+
+      let base = new Date();
+
+      base.setHours(0,0,0,0);
+
+      if (consultaUltimaStr) {
+
+        const c = new Date(consultaUltimaStr + "T00:00:00");
+
+        if (!isNaN(c)) base = c;
+
+      }
+
+
+
+      const prox = new Date(base.getTime() + diasIntervalo * 86400000);
+
+      return prox.toISOString().slice(0, 10);
+
+    }
+
+
+
+    function formatBadgeExame(status, label) {
+
+      if (!status) return `<span class="badge badge-neutral">${label}: não solicitado</span>`;
+
+      if (status === "realizado") return `<span class="badge badge-ok">${label}: realizado</span>`;
+
+      if (status === "solicitado") return `<span class="badge badge-warn">${label}: solicitado</span>`;
+
+      return `<span class="badge badge-neutral">${label}: não informado</span>`;
+
+    }
+
+
+
+    function badgeOkPend(status, okText, pendText) {
+
+      if (!status) return `<span class="badge badge-neutral">${pendText}</span>`;
+
+      if (status === "ok") return `<span class="badge badge-ok">${okText}</span>`;
+
+      if (status === "pendente") return `<span class="badge badge-warn">${pendText}</span>`;
+
+      return `<span class="badge badge-neutral">${pendText}</span>`;
+
+    }
+
+
+
+    function gerarAlertasExames(ig, ex1, ex2, ex3, swab) {
+
+      if (!ig) return "";
+
+      const w = ig.semanas;
+
+      const alertas = [];
+
+
+
+      if (w <= 13 && ex1 !== "realizado") {
+
+        alertas.push("Garantir exames de 1º tri.");
+
+      }
+
+
+
+      if (w >= 20 && w <= 26) {
+
+        alertas.push("Verificar/solicitar US morfológica 20–26s.");
+
+      }
+
+
+
+      if (w >= 24 && w <= 28 && ex2 !== "realizado") {
+
+        alertas.push("Solicitar TTOG + exames 2º tri.");
+
+      }
+
+
+
+      if (w >= 32 && w <= 36 && ex3 !== "realizado") {
+
+        alertas.push("Solicitar exames 3º tri (32–36s).");
+
+      }
+
+
+
+      if (w >= 34 && w <= 37) {
+
+        alertas.push("Avaliar US de 34–37s.");
+
+      }
+
+
+
+      if (w >= 35 && w <= 37 && swab !== "realizado") {
+
+        alertas.push("Solicitar swab retal-vaginal 35–37s.");
+
+      }
+
+
+
+      return alertas.join(" ");
+
+    }
+
+
+
+    function abrirResumoPDF(id) {
+
+      const lista = carregarGestantes();
+
+      const g = lista.find(x => x.id === id);
+
+      if (!g) return;
+
+
+
+      const ig = calcularIG(g.dum, g.usData, g.usSemanas, g.usDias);
+
+      const dpp = estimarDPP(g.dum, g.usData, g.usSemanas, g.usDias);
+
+      const igTexto = ig ? `${ig.semanas}s ${ig.dias}d (${ig.metodo})` : "—";
+
+
+
+      const idadeCalc = g.dataNasc ? calcularIdade(g.dataNasc) : "";
+
+
+
+      const win = window.open("", "_blank");
+
+      const html = `
+
+      <html>
+
+      <head>
+
+        <meta charset="UTF-8">
+
+        <title>Pré-natal – ${g.nome}</title>
+
+        <style>
+
+          body { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; padding: 20px; }
+
+          h1 { font-size: 20px; margin-bottom: 4px; }
+
+          h2 { font-size: 16px; margin-top: 16px; }
+
+          table { width: 100%; border-collapse: collapse; font-size: 13px; }
+
+          td { padding: 4px; border-bottom: 1px solid #ddd; vertical-align: top; }
+
+          .label { font-weight: 600; width: 160px; }
+
+        </style>
+
+      </head>
+
+      <body>
+
+        <h1>Pré-natal – Dra. Schwartz</h1>
+
+        <p>Resumo individual da gestante</p>
+
+
+
+        <h2>1. Identificação</h2>
+
+        <table>
+
+          <tr><td class="label">Nome</td><td>${g.nome || ""}</td></tr>
+
+          <tr><td class="label">Data de nascimento</td><td>${g.dataNasc || ""}${idadeCalc ? " ("+idadeCalc+" anos)" : ""}</td></tr>
+
+          <tr><td class="label">Idade (campo)</td><td>${g.idade || ""}</td></tr>
+
+          <tr><td class="label">UBS</td><td>${g.ubs || ""}</td></tr>
+
+          <tr><td class="label">Microárea</td><td>${g.microarea || ""}</td></tr>
+
+          <tr><td class="label">ACS</td><td>${g.acs || ""}</td></tr>
+
+        </table>
+
+
+
+        <h2>2. Gestação</h2>
+
+        <table>
+
+          <tr><td class="label">Risco</td><td>${g.risco || ""}</td></tr>
+
+          <tr><td class="label">DUM</td><td>${g.dum || ""}</td></tr>
+
+          <tr><td class="label">1ª US</td><td>${g.usData || ""}${g.usSemanas ? " (" + g.usSemanas + "s" + (g.usDias ? " " + g.usDias + "d" : "") + ")" : ""}</td></tr>
+
+          <tr><td class="label">IG hoje</td><td>${igTexto}</td></tr>
+
+          <tr><td class="label">DPP</td><td>${dpp || ""}</td></tr>
+
+        </table>
+
+
+
+        <h2>3. Consultas</h2>
+
+        <table>
+
+          <tr><td class="label">Última consulta</td><td>${g.consultaUltima || ""}</td></tr>
+
+          <tr><td class="label">Próxima consulta</td><td>${g.consultaProxima || ""}</td></tr>
+
+        </table>
+
+
+
+        <h2>4. Exames, vacinas e odonto</h2>
+
+        <table>
+
+          <tr><td class="label">Exames 1º tri</td><td>${g.ex1 || ""}</td></tr>
+
+          <tr><td class="label">Exames 2º tri / TTOG</td><td>${g.ex2 || ""}</td></tr>
+
+          <tr><td class="label">Exames 3º tri</td><td>${g.ex3 || ""}</td></tr>
+
+          <tr><td class="label">Swab RV</td><td>${g.swab || ""}</td></tr>
+
+          <tr><td class="label">Vacinas</td><td>${g.vacinas || ""}</td></tr>
+
+          <tr><td class="label">Odonto</td><td>${g.odonto || ""}</td></tr>
+
+        </table>
+
+
+
+        <h2>5. Condições, alergias e justificativa</h2>
+
+        <table>
+
+          <tr><td class="label">Condições de saúde</td><td>${(g.condicoes || "").replace(/\\n/g,"<br>")}</td></tr>
+
+          <tr><td class="label">Alergias</td><td>${(g.alergias || "").replace(/\\n/g,"<br>")}</td></tr>
+
+          <tr><td class="label">Justificativa do risco</td><td>${(g.justificativa || "").replace(/\\n/g,"<br>")}</td></tr>
+
+        </table>
+
+
+
+        <script>
+
+          window.print();
+
+        </script>
+
+      </body>
+
+      </html>
+
+      `;
+
+
+
+      win.document.open();
+
+      win.document.write(html);
+
+      win.document.close();
+
+    }
+
+
+
+    function renderizarTabela() {
+
+      const corpo = document.getElementById("tabela-gestantes");
+
+      corpo.innerHTML = "";
+
+
+
+      const lista = carregarGestantes();
+
+      if (!lista.length) {
+
+        corpo.innerHTML = "<tr><td colspan='9'>Nenhuma gestante cadastrada.</td></tr>";
+
+        return;
+
+      }
+
+
+
+      const hoje = new Date();
+
+      hoje.setHours(0,0,0,0);
+
+      const hojeNum = hoje.getTime();
+
+
+
+      lista.forEach(g => {
+
+        g.ig = calcularIG(g.dum, g.usData, g.usSemanas, g.usDias);
+
+      });
+
+
+
+      lista.sort((a,b) => {
+
+        const aProx = a.consultaProxima ? new Date(a.consultaProxima).getTime() : Infinity;
+
+        const bProx = b.consultaProxima ? new Date(b.consultaProxima).getTime() : Infinity;
+
+        const aAtraso = (aProx < hojeNum) ? 1 : 0;
+
+        const bAtraso = (bProx < hojeNum) ? 1 : 0;
+
+        if (aAtraso !== bAtraso) return bAtraso - aAtraso;
+
+
+
+        const prioridadeRisco = { "alto": 3, "intermediario": 2, "baixo": 1, "": 0, null: 0 };
+
+        const rA = prioridadeRisco[a.risco] || 0;
+
+        const rB = prioridadeRisco[b.risco] || 0;
+
+        if (rA !== rB) return rB - rA;
+
+
+
+        const igA = a.ig ? a.ig.total : -1;
+
+        const igB = b.ig ? b.ig.total : -1;
+
+        return igB - igA;
+
+      });
+
+
+
+      const filtrada = lista.filter(g => {
+
+        if (filtroAtual === "todas") return true;
+
+
+
+        const prox = g.consultaProxima ? new Date(g.consultaProxima + "T00:00:00").getTime() : null;
+
+
+
+        if (filtroAtual === "atraso") {
+
+          if (!prox) return false;
+
+          return prox < hojeNum;
+
+        }
+
+
+
+        if (filtroAtual === "risco") {
+
+          return g.risco === "intermediario" || g.risco === "alto";
+
+        }
+
+
+
+        return true;
+
+      });
+
+
+
+      if (!filtrada.length) {
+
+        corpo.innerHTML = "<tr><td colspan='9'>Nenhuma gestante no filtro selecionado.</td></tr>";
+
+        return;
+
+      }
+
+
+
+      filtrada.forEach(g => {
+
+        const ig = g.ig;
+
+        const risco = g.risco || "";
+
+        const dpp = estimarDPP(g.dum, g.usData, g.usSemanas, g.usDias);
+
+
+
+        let classeLinha = "";
+
+        if (risco === "baixo") classeLinha = "row-baixo";
+
+        if (risco === "intermediario") classeLinha = "row-intermediario";
+
+        if (risco === "alto") classeLinha = "row-alto";
+
+
+
+        const igTexto = ig ? `${ig.semanas}s ${ig.dias}d (${ig.metodo})` : "—";
+
+
+
+        const pillClass = risco ? `pill-risk ${risco}` : "pill-risk";
+
+
+
+        const idadeCalc = g.dataNasc ? calcularIdade(g.dataNasc) : "";
+
+
+
+        const linha = document.createElement("tr");
+
+        linha.className = classeLinha;
+
+
+
+        linha.innerHTML = `
+
+        <td>${g.nome || ""}</td>
+
+        <td>
+
+          ${ig ? `<span class="pill-ig">${igTexto}</span><br><span class="small">DPP: ${dpp || "—"}</span>` : "—"}
+
+        </td>
+
+        <td>
+
+          <span class="${pillClass}">
+
+            ${risco === "baixo" ? "Risco habitual" : risco === "intermediario" ? "Intermediário" : risco === "alto" ? "Alto risco" : "Não informado"}
+
+          </span>
+
+        </td>
+
+        <td>
+
+          <span class="small">
+
+            <b>UBS:</b> ${g.ubs || "-"}<br>
+
+            <b>Microárea:</b> ${g.microarea || "-"}<br>
+
+            <b>ACS:</b> ${g.acs || "-"}
+
+          </span>
+
+        </td>
+
+        <td>
+
+          <span class="small">
+
+            <b>DUM:</b> ${g.dum || "-"}<br>
+
+            <b>1ª US:</b> ${g.usData || "-"}
+
+            ${g.usSemanas ? " (" + g.usSemanas + "s" + (g.usDias ? " " + g.usDias + "d" : "") + ")" : ""}
+
+          </span>
+
+        </td>
+
+        <td>
+
+          <span class="small">
+
+            <b>Última:</b> ${g.consultaUltima || "-"}<br>
+
+            <b>Próxima:</b> ${g.consultaProxima || "-"}
+
+            ${g.consultaProxima && new Date(g.consultaProxima + "T00:00:00").getTime() < hojeNum ? "<br><span class='alert-text'>⚠ Em atraso</span>" : ""}
+
+          </span>
+
+        </td>
+
+        <td>
+
+          <span class="small">
+
+            ${formatBadgeExame(g.ex1, "Exames 1º tri")}<br>
+
+            ${formatBadgeExame(g.ex2, "Exames 2º tri/TTOG")}<br>
+
+            ${formatBadgeExame(g.ex3, "Exames 3º tri")}<br>
+
+            ${formatBadgeExame(g.swab, "Swab RV")}<br>
+
+            ${badgeOkPend(g.vacinas, "Vacinas em dia", "Vacinas pendentes")}<br>
+
+            ${badgeOkPend(g.odonto, "Odonto OK", "Odonto pendente")}<br>
+
+            ${(() => {
+
+              const alertas = gerarAlertasExames(ig, g.ex1, g.ex2, g.ex3, g.swab);
+
+              return alertas ? "<br><span class='alert-text'>" + alertas + "</span>" : "";
+
+            })()}
+
+          </span>
+
+        </td>
+
+        <td>
+
+          <span class="small">
+
+            ${g.condicoes ? "<b>Condições:</b> " + g.condicoes.replace(/\\n/g,"<br>") + "<br>" : ""}
+
+            ${g.alergias ? "<b>Alergias:</b> " + g.alergias.replace(/\\n/g,"<br>") + "<br>" : ""}
+
+            ${g.justificativa ? "<b>Justificativa:</b> " + g.justificativa.replace(/\\n/g,"<br>") : ""}
+
+            ${!g.condicoes && !g.alergias && !g.justificativa ? "—" : ""}
+
+          </span>
+
+        </td>
+
+        <td>
+
+          <button class="btn-outline btn-small" type="button" onclick='editarGestante(${JSON.stringify(g.id)})'>✏️ Editar</button><br>
+
+          <button class="btn-outline btn-small" type="button" onclick='abrirResumoPDF(${JSON.stringify(g.id)})'>📄 PDF</button><br>
+
+          <button class="btn-danger btn-small" type="button" onclick='removerGestante(${JSON.stringify(g.id)})'>🗑️ Remover</button>
+
+        </td>
+
+        `;
+
+
+
+        corpo.appendChild(linha);
+
+      });
+
+
+
+      atualizarBotoesFiltro();
+
+    }
+
+
+
+    function atualizarBotoesFiltro() {
+
+      ["f-todas", "f-atraso", "f-risco"].forEach(id => {
+
+        const btn = document.getElementById(id);
+
+        if (!btn) return;
+
+        btn.classList.remove("btn-filter-active");
+
+      });
+
+
+
+      if (filtroAtual === "todas") document.getElementById("f-todas").classList.add("btn-filter-active");
+
+      if (filtroAtual === "atraso") document.getElementById("f-atraso").classList.add("btn-filter-active");
+
+      if (filtroAtual === "risco") document.getElementById("f-risco").classList.add("btn-filter-active");
+
+    }
+
+
+
+    function setFiltro(tipo) {
+
+      filtroAtual = tipo;
+
+      renderizarTabela();
+
+    }
+
+
+
+    function novoCadastro() {
+
+      document.getElementById("formGestante").reset();
+
+      document.getElementById("id").value = "";
+
+      document.getElementById("dpp").value = "";
+
+    }
+
+
+
+    function preencherFormulario(g) {
+
+      document.getElementById("id").value = g.id;
+
+      document.getElementById("nome").value = g.nome || "";
+
+      document.getElementById("dataNasc").value = g.dataNasc || "";
+
+      document.getElementById("idade").value = g.idade || "";
+
+      document.getElementById("ubs").value = g.ubs || "";
+
+      document.getElementById("microarea").value = g.microarea || "";
+
+      document.getElementById("acs").value = g.acs || "";
+
+      document.getElementById("risco").value = g.risco || "";
+
+      document.getElementById("dum").value = g.dum || "";
+
+      document.getElementById("usData").value = g.usData || "";
+
+      document.getElementById("usSemanas").value = g.usSemanas ?? "";
+
+      document.getElementById("usDias").value = g.usDias ?? "";
+
+      document.getElementById("consultaUltima").value = g.consultaUltima || "";
+
+      document.getElementById("consultaProxima").value = g.consultaProxima || "";
+
+      document.getElementById("ex1").value = g.ex1 || "";
+
+      document.getElementById("ex2").value = g.ex2 || "";
+
+      document.getElementById("ex3").value = g.ex3 || "";
+
+      document.getElementById("swab").value = g.swab || "";
+
+      document.getElementById("vacinas").value = g.vacinas || "";
+
+      document.getElementById("odonto").value = g.odonto || "";
+
+      document.getElementById("condicoes").value = g.condicoes || "";
+
+      document.getElementById("alergias").value = g.alergias || "";
+
+      document.getElementById("justificativa").value = g.justificativa || "";
+
+
+
+      const dpp = estimarDPP(g.dum, g.usData, g.usSemanas, g.usDias);
+
+      document.getElementById("dpp").value = dpp || "";
+
+
+
+      window.scrollTo({ top: 0, behavior: "smooth" });
+
+    }
+
+
+
+    function editarGestante(id) {
+
+      const lista = carregarGestantes();
+
+      const g = lista.find(x => x.id === id);
+
+      if (!g) return;
+
+      preencherFormulario(g);
+
+    }
+
+
+
+    function removerGestante(id) {
+
+      if (!confirm("Deseja realmente remover esta gestante?")) return;
+
+      let lista = carregarGestantes();
+
+      lista = lista.filter(g => g.id !== id);
+
+      salvarGestantes(lista);
+
+      renderizarTabela();
+
+    }
+
+
+
+    function salvarGestante() {
+
+      const nome = document.getElementById("nome").value.trim();
+
+      if (!nome) {
+
+        alert("Informe o nome da gestante.");
+
+        return;
+
+      }
+
+
+
+      const dum = document.getElementById("dum").value || "";
+
+      const usData = document.getElementById("usData").value || "";
+
+      const usSem = document.getElementById("usSemanas").value || "";
+
+      const usDia = document.getElementById("usDias").value || "";
+
+      const risco = document.getElementById("risco").value || "";
+
+      const consultaUltima = document.getElementById("consultaUltima").value || "";
+
+      let consultaProxima = document.getElementById("consultaProxima").value || "";
+
+
+
+      const ig = calcularIG(dum, usData, usSem, usDia);
+
+      const dpp = estimarDPP(dum, usData, usSem, usDia);
+
+      document.getElementById("dpp").value = dpp || "";
+
+
+
+      if (!consultaProxima && ig) {
+
+        consultaProxima = sugerirProximaConsulta(ig, risco, consultaUltima);
+
+      }
+
+
+
+      const idExistente = document.getElementById("id").value;
+
+      const isNovo = !idExistente;
+
+
+
+      const gestante = {
+
+        id: isNovo ? Date.now() : Number(idExistente),
+
+        nome,
+
+        dataNasc: document.getElementById("dataNasc").value,
+
+        idade: document.getElementById("idade").value,
+
+        ubs: document.getElementById("ubs").value,
+
+        microarea: document.getElementById("microarea").value,
+
+        acs: document.getElementById("acs").value,
+
+        risco,
+
+        dum,
+
+        usData,
+
+        usSemanas: usSem,
+
+        usDias: usDia,
+
+        consultaUltima,
+
+        consultaProxima,
+
+        dpp,
+
+        ex1: document.getElementById("ex1").value,
+
+        ex2: document.getElementById("ex2").value,
+
+        ex3: document.getElementById("ex3").value,
+
+        swab: document.getElementById("swab").value,
+
+        vacinas: document.getElementById("vacinas").value,
+
+        odonto: document.getElementById("odonto").value,
+
+        condicoes: document.getElementById("condicoes").value,
+
+        alergias: document.getElementById("alergias").value,
+
+        justificativa: document.getElementById("justificativa").value
+
+      };
+
+
+
+      let lista = carregarGestantes();
+
+      if (isNovo) {
+
+        lista.push(gestante);
+
+      } else {
+
+        lista = lista.map(g => g.id === gestante.id ? gestante : g);
+
+      }
+
+
+
+      salvarGestantes(lista);
+
+      renderizarTabela();
+
+      alert("Gestante salva/atualizada com sucesso.");
+
+    }
+
+
+
+    function exportarCSV() {
+
+      const lista = carregarGestantes();
+
+      if (!lista.length) {
+
+        alert("Nenhuma gestante para exportar.");
+
+        return;
+
+      }
+
+
+
+      const linhas = [];
+
+      const cabecalho = [
+
+        "Nome","DataNasc","IdadeCampo","UBS","Microarea","ACS","Risco",
+
+        "DUM","Data1aUS","IGUS_sem","IGUS_dias",
+
+        "UltimaConsulta","ProximaConsulta","DPP",
+
+        "Exames1Tri","Exames2Tri_TTOG","Exames3Tri",
+
+        "Swab","Vacinas","Odonto",
+
+        "CondicoesSaude","Alergias","Justificativa"
+
+      ];
+
+      linhas.push(cabecalho.join(";"));
+
+
+
+      lista.forEach(g => {
+
+        const linha = [
+
+          g.nome || "",
+
+          g.dataNasc || "",
+
+          g.idade || "",
+
+          g.ubs || "",
+
+          g.microarea || "",
+
+          g.acs || "",
+
+          g.risco || "",
+
+          g.dum || "",
+
+          g.usData || "",
+
+          g.usSemanas || "",
+
+          g.usDias || "",
+
+          g.consultaUltima || "",
+
+          g.consultaProxima || "",
+
+          g.dpp || "",
+
+          g.ex1 || "",
+
+          g.ex2 || "",
+
+          g.ex3 || "",
+
+          g.swab || "",
+
+          g.vacinas || "",
+
+          g.odonto || "",
+
+          (g.condicoes || "").replace(/[\r\n]+/g," "),
+
+          (g.alergias || "").replace(/[\r\n]+/g," "),
+
+          (g.justificativa || "").replace(/[\r\n]+/g," ")
+
+        ];
+
+        linhas.push(linha.join(";"));
+
+      });
+
+
+
+      const blob = new Blob([linhas.join("\n")], { type: "text/csv;charset=utf-8;" });
+
+      const url = URL.createObjectURL(blob);
+
+      const a = document.createElement("a");
+
+      a.href = url;
+
+      a.download = "gestantes-prenatal.csv";
+
+      a.click();
+
+      URL.revokeObjectURL(url);
+
+    }
+
+
+
+    function exportarBackup() {
+
+      const lista = carregarGestantes();
+
+      const blob = new Blob([JSON.stringify(lista, null, 2)], { type: "application/json" });
+
+      const url = URL.createObjectURL(blob);
+
+      const a = document.createElement("a");
+
+      a.href = url;
+
+      a.download = "backup-prenatal.json";
+
+      a.click();
+
+      URL.revokeObjectURL(url);
+
+    }
+
+
+
+    function importarBackup(event) {
+
+      const file = event.target.files[0];
+
+      if (!file) return;
+
+
+
+      const reader = new FileReader();
+
+      reader.onload = function(e) {
+
+        try {
+
+          const lista = JSON.parse(e.target.result);
+
+          if (!Array.isArray(lista)) throw new Error("Formato inválido");
+
+          salvarGestantes(lista);
+
+          renderizarTabela();
+
+          alert("Backup importado com sucesso!");
+
+        } catch (err) {
+
+          alert("Erro ao importar backup. Verifique o arquivo.");
+
+        }
+
+      };
+
+      reader.readAsText(file, "utf-8");
+
+    }
+
+
+
+    function exportarPDFGeral() {
+
+      const lista = carregarGestantes();
+
+      if (!lista.length) {
+
+        alert("Não há gestantes cadastradas.");
+
+        return;
+
+      }
+
+
+
+      lista.forEach(g => {
+
+        g._ig = calcularIG(g.dum, g.usData, g.usSemanas, g.usDias);
+
+      });
+
+
+
+      const grupos = {
+
+        alto: [],
+
+        intermediario: [],
+
+        baixo: [],
+
+        outro: []
+
+      };
+
+
+
+      lista.forEach(g => {
+
+        const r = g.risco || "";
+
+        if (r === "alto") grupos.alto.push(g);
+
+        else if (r === "intermediario") grupos.intermediario.push(g);
+
+        else if (r === "baixo") grupos.baixo.push(g);
+
+        else grupos.outro.push(g);
+
+      });
+
+
+
+      function ordenarPorIG(arr) {
+
+        arr.sort((a, b) => {
+
+          const iga = a._ig ? a._ig.total : -1;
+
+          const igb = b._ig ? b._ig.total : -1;
+
+          return igb - iga;
+
+        });
+
+      }
+
+
+
+      ordenarPorIG(grupos.alto);
+
+      ordenarPorIG(grupos.intermediario);
+
+      ordenarPorIG(grupos.baixo);
+
+      ordenarPorIG(grupos.outro);
+
+
+
+      function montarSecao(titulo, arr, classeRisco) {
+
+        if (!arr.length) return "";
+
+        let html = "<h2>" + titulo + " (" + arr.length + ")</h2>";
+
+        html += "<table>";
+
+        html += "<tr>" +
+
+          "<th>Nome</th>" +
+
+          "<th>UBS / Microárea / ACS</th>" +
+
+          "<th>IG hoje / DPP</th>" +
+
+          "<th>DUM / 1ª US</th>" +
+
+          "<th>Consultas</th>" +
+
+          "<th>Motivo da estratificação / Condições / Alergias</th>" +
+
+        "</tr>";
+
+
+
+        arr.forEach(g => {
+
+          const ig = g._ig;
+
+          const igTxt = ig ? (ig.semanas + "s " + ig.dias + "d (" + ig.metodo + ")") : "—";
+
+          const dpp = estimarDPP(g.dum, g.usData, g.usSemanas, g.usDias);
+
+
+
+          html += "<tr class='" + classeRisco + "'>";
+
+
+
+          html += "<td>" + (g.nome || "") + "</td>";
+
+
+
+          html += "<td>" +
+
+            "UBS: " + (g.ubs || "-") + "<br>" +
+
+            "Microárea: " + (g.microarea || "-") + "<br>" +
+
+            "ACS: " + (g.acs || "-") +
+
+          "</td>";
+
+
+
+          html += "<td>" +
+
+            "IG: " + igTxt + "<br>" +
+
+            "DPP: " + (dpp || "—") +
+
+          "</td>";
+
+
+
+          html += "<td>" +
+
+            "DUM: " + (g.dum || "-") + "<br>" +
+
+            "1ª US: " + (g.usData || "-") +
+
+            (g.usSemanas ? " (" + g.usSemanas + "s" + (g.usDias ? " " + g.usDias + "d" : "") + ")" : "") +
+
+          "</td>";
+
+
+
+          html += "<td>" +
+
+            "Última: " + (g.consultaUltima || "-") + "<br>" +
+
+            "Próx.: " + (g.consultaProxima || "-") +
+
+          "</td>";
+
+
+
+          html += "<td>" +
+
+            "<b>Motivo do risco:</b> " + ((g.justificativa || "").replace(/\\n/g, "<br>") || "-") + "<br>" +
+
+            "<b>Condições:</b> " + ((g.condicoes || "").replace(/\\n/g, "<br>") || "-") + "<br>" +
+
+            "<b>Alergias:</b> " + ((g.alergias || "").replace(/\\n/g, "<br>") || "-") +
+
+          "</td>";
+
+
+
+          html += "</tr>";
+
+        });
+
+
+
+        html += "</table>";
+
+        return html;
+
+      }
+
+
+
+      let html = "";
+
+      html += "<html><head><meta charset='UTF-8'><title>Relatório geral de gestantes</title>";
+
+      html += "<style>" +
+
+        "body { font-family: Arial, sans-serif; margin: 16px; }" +
+
+        "h1 { font-size: 20px; margin-bottom: 4px; }" +
+
+        "h2 { font-size: 16px; margin-top: 18px; }" +
+
+        "table { border-collapse: collapse; width: 100%; font-size: 11px; margin-bottom: 14px; }" +
+
+        "th, td { border: 1px solid #ccc; padding: 3px 4px; vertical-align: top; }" +
+
+        "th { background: #fce4ec; }" +
+
+        ".risco-alto { background-color: #ffebee; }" +
+
+        ".risco-intermediario { background-color: #fff8e1; }" +
+
+        ".risco-baixo { background-color: #e8f5e9; }" +
+
+        ".risco-outro { background-color: #f3f4f6; }" +
+
+      "</style></head><body>";
+
+
+
+      html += "<h1>Relatório geral – Pré-natal Dra. Schwartz</h1>";
+
+      html += "<div style='font-size:12px;margin-bottom:10px;'>Atualizado em: " +
+
+        new Date().toLocaleDateString("pt-BR") + "</div>";
+
+
+
+      html += montarSecao("Alto risco", grupos.alto, "risco-alto");
+
+      html += montarSecao("Risco intermediário", grupos.intermediario, "risco-intermediario");
+
+      html += montarSecao("Risco habitual", grupos.baixo, "risco-baixo");
+
+      html += montarSecao("Sem risco definido", grupos.outro, "risco-outro");
+
+
+
+      html += "</body></html>";
+
+
+
+      const win = window.open("", "_blank");
+
+      win.document.open();
+
+      win.document.write(html);
+
+      win.document.close();
+
+      win.focus();
+
+      win.print();
+
+    }
+
+
+
+    let qrInstance;
+
+    function gerarQRCode() {
+
+      const container = document.getElementById("qrcode");
+
+      container.innerHTML = "";
+
+      const url = window.location.href;
+
+      qrInstance = new QRCode(container, { text: url, width: 160, height: 160 });
+
+    }
+
+
+
+    window.addEventListener("DOMContentLoaded", () => {
+
+      renderizarTabela();
+
+      gerarQRCode();
+
+    });
+
+  </script>
+
+
+
+</body>
+
+</html>
